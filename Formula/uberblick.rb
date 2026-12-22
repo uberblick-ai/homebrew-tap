@@ -1,9 +1,9 @@
 class Uberblick < Formula
   desc "Local-first collaborative documents for people and agents"
   homepage "https://github.com/uberblick-ai/uberblick-2"
-  url "https://github.com/uberblick-ai/homebrew-tap/releases/download/v0.4.20/uberblick-0.4.20.tar.gz"
-  version "0.4.20"
-  sha256 "06bea7615a9b48c6a0bfe0a0f0ce0060699285ffad1ec5a3bf366117b0ecb1f3"
+  url "https://github.com/uberblick-ai/homebrew-tap/releases/download/v0.4.21/uberblick-0.4.21.tar.gz"
+  version "0.4.21"
+  sha256 "680dc6ae5bb1723880a346272ffc26c9991fc509f7c41641aa06676fa9062711"
   license "MIT"
 
   depends_on "node"
